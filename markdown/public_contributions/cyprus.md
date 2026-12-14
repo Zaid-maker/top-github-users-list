@@ -6657,19 +6657,6 @@ There are `934 users`  in Cyprus. You need at least `7 followers` to be on this 
 		<td>6</td>
 	</tr>
 	<tr>
-		<td>505</td>
-		<td>
-			<a href="https://github.com/gyrdym">
-				<img src="https://avatars.githubusercontent.com/u/2048325?s=72&u=891c09683568f32756531567bb2fb936dc297604&v=4" width="24" alt="Avatar of gyrdym"> gyrdym
-			</a><br/>
-			Ilia Gyrdymov
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/ilgyrd">ilgyrd</a></td>
-		<td>Limassol, Cyprus</td>
-		<td>6</td>
-	</tr>
-	<tr>
 		<td>506</td>
 		<td>
 			<a href="https://github.com/ABashkirova">
